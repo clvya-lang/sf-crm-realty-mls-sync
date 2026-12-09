@@ -1,8 +1,8 @@
-# ABWRE Real Estate & MLS Sync CRM
+# Realty Association & MLS Sync CRM
 
-[![Deploy to Salesforce](https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/src/main/webapp/resources/img/deploy.png)](https://githubsfdeploy.herokuapp.com?owner=clvya-lang&repo=sf-crm-abwre-real-estate)
+[![Deploy to Salesforce](https://raw.githubusercontent.com/afawcett/githubsfdeploy/master/src/main/webapp/resources/img/deploy.png)](https://githubsfdeploy.herokuapp.com?owner=clvya-lang&repo=sf-crm-realty-mls-sync)
 
-**Category:** Resume Portfolio (Association of Black Women in Real Estate)  
+**Category:** Industry Vertical (Real Estate Association & MLS Integration)  
 **Salesforce API Version:** 68.0 (Winter '27)
 
 ## Overview
@@ -12,7 +12,7 @@ Real estate professional association CRM featuring automated MLS property-listin
 - **Custom Objects & Fields:**
 - **`MLS_Property_Listing__c`** (MLS Property Listing): 4 custom fields
 - **`MLS_Sync_Job_Log__c`** (MLS Sync Job Log): 4 custom fields
-- **Lightning App & Tabs:** Custom Lightning App (`ABWRE Real Estate & MLS Sync CRM`) with dedicated tabs and a Lightning Record Page (`FlexiPage`)
+- **Lightning App & Tabs:** Custom Lightning App (`Realty Association & MLS Sync CRM`) with dedicated tabs and a Lightning Record Page (`FlexiPage`)
 - **Apex Automation & Tests:** `MLSPropertyListingTrigger`, `MLSPropertyListingTriggerHandler`, and `MLSPropertyListingTriggerTest` (Validates Listing Price > 0 and requires MLS External ID on all synced property listings.)
 - **Record-Triggered Flow:** Automated after-save Flow on `MLS_Sync_Job_Log__c` (Flags failed or partial MLS sync jobs for immediate developer triage.)
 - **Synthetic Sample Data:** Relational JSON data tree in `data/sample-data-plan.json`
@@ -38,12 +38,12 @@ erDiagram
 
 ## Quick Deploy, Seed & Test in a Scratch Org
 ```bash
-git clone https://github.com/clvya-lang/sf-crm-abwre-real-estate.git
-cd sf-crm-abwre-real-estate
-sf org create scratch -f config/project-scratch-def.json -a sf-crm-abwre-real-estate -d 14
-sf project deploy start -o sf-crm-abwre-real-estate
-sf org assign permset -n sf_crm_abwre_real_estate_Admin -o sf-crm-abwre-real-estate
-sf data import tree -p data/sample-data-plan.json -o sf-crm-abwre-real-estate
-sf apex run test -n MLSPropertyListingTriggerTest -r human -o sf-crm-abwre-real-estate
-sf org open -o sf-crm-abwre-real-estate
+git clone https://github.com/clvya-lang/sf-crm-realty-mls-sync.git
+cd sf-crm-realty-mls-sync
+sf org create scratch -f config/project-scratch-def.json -a sf-crm-realty-mls-sync -d 14
+sf project deploy start -o sf-crm-realty-mls-sync
+sf org assign permset -n sf_crm_realty_mls_sync_Admin -o sf-crm-realty-mls-sync
+sf data import tree -p data/sample-data-plan.json -o sf-crm-realty-mls-sync
+sf apex run test -n MLSPropertyListingTriggerTest -r human -o sf-crm-realty-mls-sync
+sf org open -o sf-crm-realty-mls-sync
 ```

@@ -1,6 +1,6 @@
 /**
  * @description Handler class for MLSPropertyListingTrigger
- * Enforces data quality and business rules for ABWRE Real Estate & MLS Sync CRM.
+ * Enforces data quality and business rules for Realty Association & MLS Sync CRM.
  */
 public with sharing class MLSPropertyListingTriggerHandler {
     public static void validateRecords(List<MLS_Property_Listing__c> records) {

@@ -5,7 +5,7 @@
       "default": true
     }
   ],
-  "name": "sf-crm-abwre-real-estate",
+  "name": "sf-crm-realty-mls-sync",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "68.0"
