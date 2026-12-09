@@ -1,0 +1,18 @@
+[
+  {
+    "sobject": "MLS_Property_Listing__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "MLS_Property_Listing__c.json"
+    ]
+  },
+  {
+    "sobject": "MLS_Sync_Job_Log__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "MLS_Sync_Job_Log__c.json"
+    ]
+  }
+]

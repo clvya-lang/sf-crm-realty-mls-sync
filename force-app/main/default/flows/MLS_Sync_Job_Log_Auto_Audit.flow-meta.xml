@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <description>Flags failed or partial MLS sync jobs for immediate developer triage.</description>
+    <interviewLabel>ABWRE Real Estate &amp; MLS Sync CRM - MLS Sync Job Log Auto-Audit {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>ABWRE Real Estate &amp; MLS Sync CRM - MLS Sync Job Log Auto-Audit</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <object>MLS_Sync_Job_Log__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

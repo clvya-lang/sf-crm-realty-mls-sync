@@ -1,0 +1,12 @@
+{
+  "orgName": "ABWRE Real Estate & MLS Sync CRM",
+  "edition": "Developer",
+  "features": [
+    "EnableSetPasswordInApi"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    }
+  }
+}

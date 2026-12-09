@@ -1,0 +1,15 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "MLS_Sync_Job_Log__c",
+        "referenceId": "MLS_Sync_Job_Log__cRef1"
+      },
+      "Name": "SYNC-2026-12-01",
+      "Records_Upserted__c": 240,
+      "Duration_Minutes__c": 14.5,
+      "Sync_Status__c": "Success",
+      "Run_Date__c": "2026-12-01"
+    }
+  ]
+}

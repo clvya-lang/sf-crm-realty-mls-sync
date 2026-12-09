@@ -1,0 +1,15 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "MLS_Property_Listing__c",
+        "referenceId": "MLS_Property_Listing__cRef1"
+      },
+      "Name": "1420 Peachtree St NE",
+      "MLS_External_Id__c": "MLS-GA-884120",
+      "Listing_Price__c": 625000.0,
+      "Property_Status__c": "Active",
+      "Zip_Code__c": "30309"
+    }
+  ]
+}
